@@ -1,16 +1,95 @@
-# React + Vite
+# Agency-Ai 
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern full-stack productivity platform built to help teams and individuals manage tasks efficiently with real-time collaboration, intuitive workflows, and a clean user experience.
 
-Currently, two official plugins are available:
+##  LIVE DEMO
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Visit the 👉 [Agency-Ai Live Demo](https://agency-ai-gold-delta.vercel.app/)
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+##  Overview
 
-## Expanding the ESLint configuration
+**Agency-Ai** is a full-stack task management application designed to improve productivity through organized workflows and collaborative tools.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+The platform provides a powerful Kanban-style task management experience with:
+
+-  Real-time task updates
+-  Fully responsive design
+-  Modern UI with Tailwind CSS
+-  Fast and scalable MERN architecture
+
+Built for teams, agencies, and individuals who need a simple but powerful way to organize projects and track progress.
+
+---
+
+# ✨ Key Features
+
+##  Task Management
+
+- Create, update, and delete tasks
+- Organize tasks into customizable boards
+- Drag-and-drop task movement between columns
+- Track task status and progress
+
+##  Real-Time Experience
+
+- Instant updates across the application
+- Smooth interactions without page refreshes
+- Optimized state management
+
+##  Modern UI/UX
+
+- Clean productivity-focused interface
+- Responsive across desktop, tablet, and mobile
+- Smooth animations and transitions
+- Built with Tailwind CSS
+
+---
+
+#  Tech Stack
+
+## Frontend
+
+- React.js
+- Tailwind CSS
+- JavaScript
+- Vite
+- React Router
+- Modern UI components
+
+
+## Tools & Deployment
+
+- Git & GitHub
+- Vercel
+- npm
+
+---
+
+# 🧩 Main Components
+
+### Authentication
+
+- User registration
+- Login system
+- JWT authorization
+
+### Dashboard
+
+- Project overview
+- Task statistics
+- Productivity tracking
+
+### Kanban Board
+
+- Drag-and-drop workflow
+- Task organization
+- Status management
+
+### User Experience
+
+- Responsive navigation
+- Interactive UI
+- Smooth transitions
+
