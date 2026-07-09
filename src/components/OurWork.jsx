@@ -1,5 +1,5 @@
 import Title from "./Title";
-import assets from "../assets/assets";
+import assets from "../assets/assets/assets.js";
 import { motion } from "motion/react";
 
 const OurWork = () => {

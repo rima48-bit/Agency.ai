@@ -1,4 +1,4 @@
-import assets from "../assets/assets";
+import assets from "../assets/assets/assets.js";
 import ServiceCard from "./ServiceCard";
 import Title from "./Title";
 import { motion } from "motion/react";
